@@ -387,6 +387,17 @@
     --chart-series-1: #2a78d6;
     --chart-series-2: #eb6834;
 
+    /* Other people's cursors and their name labels in the Lab notes page
+       editor, one per person in turn. Each is a label background under
+       --text-inverse (white text in light mode, black in dark), at 4.5:1
+       or more, so dark mode has its own lighter set. */
+    --editor-cursor-1: var(--chart-series-1);
+    --editor-cursor-2: var(--ucb-green);
+    --editor-cursor-3: var(--ucb-brick);
+    --editor-cursor-4: var(--ucb-gold-text);
+    --editor-cursor-5: var(--ucb-red);
+    --editor-cursor-6: var(--ucb-link-blue);
+
     /* Muted */
     --color-muted: var(--gray-500);
     --color-muted-bg: var(--gray-100);
@@ -978,6 +989,11 @@
 
     --chart-series-1: #3987e5;
     --chart-series-2: #d95926;
+    --editor-cursor-2: var(--ucb-gold);
+    --editor-cursor-3: var(--ucb-medium-blue);
+    --editor-cursor-4: var(--ucb-amber);
+    --editor-cursor-5: var(--chart-series-2);
+    --editor-cursor-6: var(--ucb-light-green);
 
     /* Light mode's --gray-200 (#eeeeee) is a near-white raised surface; unset
        here it leaked into dark mode as a white fill, and four separate rules
