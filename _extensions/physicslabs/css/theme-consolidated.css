@@ -232,6 +232,13 @@
        default covers the moment before it runs, and Quarto course sites, where
        it never runs. */
     --header-height: 100px;
+    /* The back-to-top button's size and its distance from the window's corner
+       (site-chrome.css); Lab notes' + stands beside it, so both read these */
+    --back-to-top-size: 45px;
+    --back-to-top-offset: 2rem;
+    /* Its distance from the window's bottom: raised where a page has a bar along
+       the bottom (Lab notes' tabs on phones) */
+    --back-to-top-bottom: var(--back-to-top-offset);
 
     /* ===== TRANSITIONS ===== */
     --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
