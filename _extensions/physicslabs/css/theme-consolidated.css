@@ -418,6 +418,13 @@
     --color-focus: var(--focus-outline-color);
     --color-accent: var(--ucb-gold);
     --drop-target-bg: var(--ucb-light-gold);   /* a file drop zone while something is dragged over it */
+    /* Lab notes card colors (notes.css): each person's own, for sorting at a glance; text keeps AA on each */
+    --note-red-bg: var(--red-50);
+    --note-yellow-bg: var(--yellow-50);
+    --note-green-bg: var(--green-50);
+    --note-blue-bg: var(--blue-50);
+    --note-purple-bg: var(--purple-50);
+    --note-gray-bg: var(--gray-200);
 
     /* ===== QUARTO CONTENT ===== */
     --section-number-color: var(--text-secondary);
@@ -955,6 +962,13 @@
     --color-link-active: var(--ucb-gold-dark);
     --color-link-active-bg: rgba(207, 184, 124, 0.25);
     --drop-target-bg: rgba(207, 184, 124, 0.15);
+    /* Lab notes card colors: the dark scale, so light text keeps AA */
+    --note-red-bg: var(--red-800);
+    --note-yellow-bg: var(--yellow-800);
+    --note-green-bg: var(--green-800);
+    --note-blue-bg: var(--blue-800);
+    --note-purple-bg: var(--purple-800);
+    --note-gray-bg: var(--gray-800);
 
     /* ===== QUARTO CONTENT (Dark Mode) ===== */
     --section-number-color: var(--ucb-gold);
