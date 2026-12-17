@@ -285,6 +285,9 @@
     --bg-elevated: var(--ucb-white);     /* Cards, modals */
     --bg-inverse: var(--ucb-black);
     --bg-overlay: rgba(255, 255, 255, 0.95);  /* Image zoom backdrop */
+    /* A toast or undo bar over the page: dark on light pages */
+    --toast-bg: var(--ucb-black);
+    --toast-text: var(--ucb-white);
 
     /* ===== COURSE CHIP COLOR ===== */
     /* Data-driven categorical color: the HUE is supplied per element from
@@ -932,6 +935,9 @@
     --bg-elevated: var(--gray-950);
     --bg-inverse: var(--ucb-white);
     --bg-overlay: rgba(0, 0, 0, 0.90);
+    /* A raised gray on dark pages (white glared, and hid its actions): 9:1 */
+    --toast-bg: var(--gray-800);
+    --toast-text: var(--gray-200);
 
     /* Course chip color — same hue, retuned S/L for the dark surface. */
     --course-sat: 48%;
