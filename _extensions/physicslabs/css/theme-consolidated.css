@@ -653,18 +653,18 @@
     /* Syntax highlighting tokens (Pygments default / Pandoc light) */
     --syntax-keyword: #007020;
     --syntax-type: #902000;
-    --syntax-comment: #60a0b0;
+    --syntax-comment: #437986;
     --syntax-string: #4070a0;
     --syntax-string-escape: #4070a0;
     --syntax-string-regex: #235388;
-    --syntax-number: #40a070;
+    --syntax-number: #337f59;
     --syntax-function: #06287e;
     --syntax-operator: #666666;
-    --syntax-variable: #bb60d5;
-    --syntax-namespace: #0e84b5;
+    --syntax-variable: #ac3ecc;
+    --syntax-namespace: #0d78a4;
     --syntax-tag: #062873;
-    --syntax-preprocessor: #bc7a00;
-    --syntax-error: #ff0000;
+    --syntax-preprocessor: #9d6600;
+    --syntax-error: #e50000;
     --syntax-highlight-bg: #ffffcc;
 
     /* ===== NAVIGATION ===== */
@@ -1145,10 +1145,10 @@
     /* Syntax highlighting tokens (VS Code Dark) */
     --syntax-keyword: #569cd6;
     --syntax-type: #4ec9b0;
-    --syntax-comment: #6a9955;
+    --syntax-comment: #6fa059;
     --syntax-string: #ce9178;
     --syntax-string-escape: #d7ba7d;
-    --syntax-string-regex: #d16969;
+    --syntax-string-regex: #d57777;
     --syntax-number: #b5cea8;
     --syntax-function: #dcdcaa;
     --syntax-operator: #d4d4d4;
@@ -1156,7 +1156,7 @@
     --syntax-namespace: #4ec9b0;
     --syntax-tag: #569cd6;
     --syntax-preprocessor: #c586c0;
-    --syntax-error: #f44747;
+    --syntax-error: #f66161;
     --syntax-highlight-bg: #3a3a3a;
 
     --modal-bg: var(--gray-950);

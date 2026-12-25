@@ -144,10 +144,6 @@
     outline-offset: 2px;
 }
 
-.code-copy-button .copy-icon {
-    font-size: 1rem;
-}
-
 /* Copied state */
 .code-copy-button.copied {
     background: var(--color-success);
